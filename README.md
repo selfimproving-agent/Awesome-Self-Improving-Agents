@@ -544,6 +544,7 @@ depending on **which component is improved** during learning and adaptation.
   | 2026 | RewardHarness: Self-Evolving Agentic Post-Training | arXiv | [paper](https://arxiv.org/abs/2605.08703) | [code](https://github.com/TIGER-AI-Lab/RewardHarness) |
   | 2026 | MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation | arXiv | [paper](https://arxiv.org/abs/2605.27366) | N/A |
   | 2026 | CODESKILL: Learning Self-Evolving Skills for Coding Agents | arXiv | [paper](https://arxiv.org/abs/2605.25430) | N/A |
+  | 2026 | Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization | arXiv | [paper](https://arxiv.org/abs/2609.34151) | N/A |
   | 2026 | PFAgent: A Tractable and Self-Evolving Power-Flow Agent for Interactive Grid Analysis | arXiv | [paper](https://arxiv.org/abs/2604.10846) | N/A |
 
   </details>
