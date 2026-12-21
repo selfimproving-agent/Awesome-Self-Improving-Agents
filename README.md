@@ -726,6 +726,7 @@ The literature is organized along two complementary perspectives:
 | 2024 | TDD-Bench Verified: Can LLMs Generate Tests for Issues Before They Get Resolved? | arXiv | [paper](https://arxiv.org/abs/2412.02883) | [code](https://github.com/IBM/TDD-Bench-Verified) |
 | 2025 | LoCoBench-Agent: An Interactive Benchmark for LLM Agents in Long-Context Software Engineering | arXiv | [paper](https://arxiv.org/abs/2511.13998) | [code](https://github.com/SalesforceAIResearch/LoCoBench-Agent) |
 | 2025 | DevAI: Automated AI Development Benchmark | ICML | [paper](https://arxiv.org/abs/2410.10934) | [code](https://github.com/metauto-ai/agent-as-a-judge) |
+| Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | [ReMynd](https://remyndai.com) | - | - | - |
 
 #### Web Navigation
 
