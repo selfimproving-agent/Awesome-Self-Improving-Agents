@@ -484,6 +484,7 @@ depending on **which component is improved** during learning and adaptation.
   | 2026 | AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation | ECCV | [paper](https://arxiv.org/abs/2609.15457) | N/A |
   | 2026 | Learning from Repair Experience: Self-Evolving Agents for Automated Vulnerability Repair | ICSE | [paper](https://arxiv.org/abs/2605.30105) | [code](https://github.com/iSEngLab/Learn-from-Repair-Experience) |
   | 2026 | Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction | arXiv | [paper](https://arxiv.org/abs/2611.10439) | N/A |
+  | 2026 | Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents | arXiv | [paper](https://arxiv.org/abs/2612.07857) | [code](https://github.com/yagobski/EvoPrivacy) |
 
   </details>
 
