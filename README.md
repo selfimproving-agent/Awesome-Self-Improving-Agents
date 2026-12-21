@@ -274,6 +274,7 @@ depending on **which component is improved** during learning and adaptation.
   | 2026 | Environmental Feedback Modeling Matters: Rethinking Feedback Treatment in Agentic Hindsight Self-Distillation | arXiv | [paper](https://arxiv.org/abs/2610.11384) | N/A |
   | 2026 | NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning | STAI-X 2026 (Paper Award Honorable Mention) | [paper](https://arxiv.org/abs/2605.16757) | [code](https://github.com/haoranlustat/NeuroMAS) |
   | 2026 | Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection | arXiv | [paper](https://arxiv.org/abs/2601.12310) | [code](https://github.com/EigenformAI/Negative-Space-Learning) |
+  | 2026 | Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks | arXiv | [paper](https://arxiv.org/abs/2612.07814) | N/A |
 
   </details>
 
@@ -484,6 +485,7 @@ depending on **which component is improved** during learning and adaptation.
   | 2026 | AnchorGUI: Asymmetric Memory for Dual-Scale Learning in GUI Navigation | ECCV | [paper](https://arxiv.org/abs/2609.15457) | N/A |
   | 2026 | Learning from Repair Experience: Self-Evolving Agents for Automated Vulnerability Repair | ICSE | [paper](https://arxiv.org/abs/2605.30105) | [code](https://github.com/iSEngLab/Learn-from-Repair-Experience) |
   | 2026 | Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction | arXiv | [paper](https://arxiv.org/abs/2611.10439) | N/A |
+  | 2026 | Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents | arXiv | [paper](https://arxiv.org/abs/2612.07857) | [code](https://github.com/yagobski/EvoPrivacy) |
 
   </details>
 
@@ -544,6 +546,7 @@ depending on **which component is improved** during learning and adaptation.
   | 2026 | RewardHarness: Self-Evolving Agentic Post-Training | arXiv | [paper](https://arxiv.org/abs/2605.08703) | [code](https://github.com/TIGER-AI-Lab/RewardHarness) |
   | 2026 | MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation | arXiv | [paper](https://arxiv.org/abs/2605.27366) | N/A |
   | 2026 | CODESKILL: Learning Self-Evolving Skills for Coding Agents | arXiv | [paper](https://arxiv.org/abs/2605.25430) | N/A |
+  | 2026 | Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization | arXiv | [paper](https://arxiv.org/abs/2609.34151) | N/A |
   | 2026 | PFAgent: A Tractable and Self-Evolving Power-Flow Agent for Interactive Grid Analysis | arXiv | [paper](https://arxiv.org/abs/2604.10846) | N/A |
 
   </details>
@@ -666,7 +669,7 @@ The literature is organized along two complementary perspectives:
 | 2025 | SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents | arXiv | [paper](https://arxiv.org/abs/2412.13178) | [code](https://github.com/shengyin1224/SafeAgentBench) |
 | 2026 | DrunkAgent: Stealthy Memory Corruption in LLM-Powered Recommender Agents | WWW | [paper](https://arxiv.org/abs/2503.23804) | N/A |
 | 2026 | ST-WebAgentBench: A Benchmark for Evaluating Safety and Trustworthiness in Web Agents | ICLR | [paper](https://openreview.net/forum?id=MuCDzH0ctf) | [code](https://github.com/segev-shlomov/ST-WebAgentBench) |
-| 2026 | ClawBench: A Benchmark for Evaluating AI Agents on Real-World Online Tasks | arXiv | [paper](https://arxiv.org/abs/2601.08613) | [code](https://github.com/TIGER-AI-Lab/ClawBench) |
+| 2026 | ClawBench: Can AI Agents Complete Everyday Online Tasks? | arXiv | [paper](https://arxiv.org/abs/2604.08523) | [code](https://github.com/TIGER-AI-Lab/ClawBench) |
 
 </details>
 
