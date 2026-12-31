@@ -701,6 +701,7 @@ The literature is organized along two complementary perspectives:
 | 2024 | SWE-Bench+: Enhanced Coding Benchmark for LLMs | arXiv | [paper](https://arxiv.org/abs/2410.06992) | N/A |
 | 2024 | Identifying the Risks of LM Agents with an LM-Emulated Sandbox | ICLR | [paper](https://openreview.net/forum?id=GEcwtMk1uA) | [code](https://github.com/ryoungj/ToolEmu) |
 | 2025 | GitTaskBench: A Benchmark for Code Agents Solving Real-World Tasks Through Code Repository Leveraging | arXiv | [paper](https://arxiv.org/abs/2508.18993) | [code](https://github.com/QuantaAlpha/GitTaskBench) |
+| 2026 | Continual-ARC: Measuring Skill Acquisition over a Working Lifetime | arXiv | [paper](https://arxiv.org/abs/2611.14505) | [code](https://github.com/unifyai/continual-arc) |
 
 #### Scaffold-Level
 
@@ -713,6 +714,7 @@ The literature is organized along two complementary perspectives:
 | 2026 | DrunkAgent: Stealthy Memory Corruption in LLM-Powered Recommender Agents | WWW | [paper](https://arxiv.org/abs/2503.23804) | N/A |
 | 2026 | RSI-Bench: Multi-Axis Benchmark for Recursive Self-Improvement | GitHub | N/A | [code](https://github.com/sunghunkwag/rsi-bench) |
 | 2026 | PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents | arXiv | [[paper]](https://arxiv.org/pdf/2608.04003) | [code](https://github.com/Gen-Verse/PAST-Bench) |
+| 2026 | Continual-ARC: Measuring Skill Acquisition over a Working Lifetime | arXiv | [paper](https://arxiv.org/abs/2611.14505) | [code](https://github.com/unifyai/continual-arc) |
 
 </details>
 
