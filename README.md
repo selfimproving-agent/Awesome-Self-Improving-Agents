@@ -277,6 +277,7 @@ depending on **which component is improved** during learning and adaptation.
   | 2026 | NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning | STAI-X 2026 (Paper Award Honorable Mention) | [paper](https://arxiv.org/abs/2605.16757) | [code](https://github.com/haoranlustat/NeuroMAS) |
   | 2026 | Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection | arXiv | [paper](https://arxiv.org/abs/2601.12310) | [code](https://github.com/EigenformAI/Negative-Space-Learning) |
   | 2026 | Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks | arXiv | [paper](https://arxiv.org/abs/2612.07814) | N/A |
+  | 2026 | Tail-Likelihood Reinforcement Learning | arXiv | [paper](https://arxiv.org/abs/2609.02987) | [code](https://github.com/Zanette-Labs/TailRL) |
 
   </details>
 
